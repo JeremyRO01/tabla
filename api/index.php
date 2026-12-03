@@ -6,7 +6,7 @@
     <title>Practica Segunda Unidad</title>
 </head>
 <body>
-    <p>Tabla de multiplicar</p>
+    <h1>Tabla de multiplicar</h1>
     <p>1 x 12 = 12</p>
     <p>2 x 12 = 24</p>
     <p>3 x 12 = 36</p>
